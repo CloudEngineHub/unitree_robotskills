@@ -2,6 +2,8 @@
 name: r1d-put-shoes-on-rack
 description: "Pick up two shoes from the floor and place them on a rack. Use for put shoes on the rack or 鞋子上架 on Unitree R1-D."
 compatibility: Python 3.10+ on Linux. Physical operation requires a configured R1-D controller and calibrated camera and motion interfaces.
+metadata:
+  version: "1.0.0"
 ---
 
 # Put shoes on the rack

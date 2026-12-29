@@ -1,6 +1,8 @@
 ---
 name: r17a-three-cups
 description: 和玩家玩三杯猜球，根据画面、杯子轨迹和对话判断藏球杯与游戏阶段，在玩家提问时指杯并接受纠正。
+metadata:
+  version: "1.0.0"
 ---
 
 # 三杯猜球

@@ -1,3 +1,11 @@
+---
+name: r1d-open-curtain
+description: 当用户要求打开窗帘时，使用 Unitree R1-D 将滑动窗帘拉至指定开度。
+compatibility: Linux、Python 3.10+。真机操作需要已配置的 R1-D 控制器，以及已标定的相机和运动接口。
+metadata:
+  version: "1.0.0"
+---
+
 # 打开窗帘
 
 [English](SKILL.md) | 中文

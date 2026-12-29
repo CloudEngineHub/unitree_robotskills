@@ -1,3 +1,11 @@
+---
+name: r1d-put-empty-bottle-in-bin
+description: 当用户要求清理空瓶时，使用 Unitree R1-D 捡起空瓶并放入敞开的垃圾桶。
+compatibility: Linux、Python 3.10+。真机操作需要已配置的 R1-D 控制器，以及已标定的相机和运动接口。
+metadata:
+  version: "1.0.0"
+---
+
 # 空瓶入桶
 
 [English](SKILL.md) | 中文

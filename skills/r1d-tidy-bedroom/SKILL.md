@@ -2,6 +2,8 @@
 name: r1d-tidy-bedroom
 description: Tidy a bedroom on Unitree R1-D. Use for morning bedroom cleanup, including bedding, shoes, laundry, curtains and an empty bottle.
 compatibility: Linux, Python 3.10+ and a calibrated R1-D site controller for physical operation.
+metadata:
+  version: "1.0.0"
 ---
 
 # Tidy the bedroom

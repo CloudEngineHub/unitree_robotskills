@@ -1,6 +1,8 @@
 ---
 name: g1d-gomoku
 description: Operate a Unitree G1-D to play Gomoku autonomously as Black. The agent reads four camera views, recognizes the board, selects a move, and performs closed-loop pickup, placement, and return; the user starts a round and confirms before the gripper releases.
+metadata:
+  version: "1.0.0"
 ---
 
 # G1-D autonomous Gomoku

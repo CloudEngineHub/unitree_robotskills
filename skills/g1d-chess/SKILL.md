@@ -1,6 +1,8 @@
 ---
 name: g1d-chess
 description: Operate a Unitree G1 with internal Dex1 grippers to play Chinese chess, including environment and site setup, robot service and waist hold, board annotation, turn planning, left/right-hand pick-and-place, capture sequences, checkpoint decisions, and post-turn review. Use when the user requests these robot chess tasks with this repository.
+metadata:
+  version: "1.0.0"
 ---
 
 # G1-D Chinese chess control

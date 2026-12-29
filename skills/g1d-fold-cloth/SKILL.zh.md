@@ -2,6 +2,8 @@
 name: g1d-fold-cloth
 description: 使用 G1-D 双臂、Dex1 夹爪和当前头腕图像折叠平铺短袖上衣，支持检查环境并查询执行进度。
 license: Apache-2.0
+metadata:
+  version: "1.0.0"
 ---
 # 折叠平铺上衣
 

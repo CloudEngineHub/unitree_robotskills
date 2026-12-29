@@ -1,3 +1,11 @@
+---
+name: r1d-put-laundry-in-hamper
+description: 当用户要求将衣物放入衣篓时，使用 Unitree R1-D 拾取目标衣物并放入衣篓。
+compatibility: Linux、Python 3.10+。真机操作需要已配置的 R1-D 控制器，以及已标定的相机和运动接口。
+metadata:
+  version: "1.0.0"
+---
+
 # 衣服入篓
 
 [English](SKILL.md) | 中文

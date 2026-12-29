@@ -2,6 +2,8 @@
 name: g1d-fold-cloth
 description: Fold a flat short-sleeved shirt on a Unitree G1-D with Dex1 grippers using current head and wrist images. Use for shirt folding, checking the setup and inspecting folding progress.
 license: Apache-2.0
+metadata:
+  version: "1.0.0"
 ---
 # Fold a flat shirt
 

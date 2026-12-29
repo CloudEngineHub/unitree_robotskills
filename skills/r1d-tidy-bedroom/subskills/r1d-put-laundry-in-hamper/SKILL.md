@@ -2,6 +2,8 @@
 name: r1d-put-laundry-in-hamper
 description: "Pick up a garment and place it in a laundry hamper. Use for put laundry in the hamper or 衣服入篓 on Unitree R1-D."
 compatibility: Python 3.10+ on Linux. Physical operation requires a configured R1-D controller and calibrated camera and motion interfaces.
+metadata:
+  version: "1.0.0"
 ---
 
 # Put laundry in the hamper

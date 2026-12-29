@@ -2,6 +2,8 @@
 name: r1d-put-empty-bottle-in-bin
 description: "Pick up an empty bottle and place it inside an open bin. Use for put an empty bottle in the bin or 空瓶入桶 on Unitree R1-D."
 compatibility: Python 3.10+ on Linux. Physical operation requires a configured R1-D controller and calibrated camera and motion interfaces.
+metadata:
+  version: "1.0.0"
 ---
 
 # Put an empty bottle in the bin

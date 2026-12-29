@@ -1,6 +1,8 @@
 ---
 name: r1d-chess
 description: 由 agent 手动控制 Unitree R1-D（R1-A7-D，Dex1 夹爪）下中国象棋：启动象棋服务并接管、读棋与选着、生成抓放位姿、完整预检、一次性执行、串行视觉门禁、故障回撤和走后复盘。用户要求用本目录让 R1-D 走棋、检查服务或棋盘状态时使用。
+metadata:
+  version: "1.0.0"
 ---
 
 # R1-D 象棋控制（agent 手动流程）

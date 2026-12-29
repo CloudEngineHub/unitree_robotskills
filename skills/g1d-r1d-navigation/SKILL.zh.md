@@ -3,6 +3,8 @@ name: g1d-r1d-navigation
 description: 通过 MCP 工具按自然语言目标驾驶 Unitree G1-D / R1-D 轮式底盘，每一步都依据相机画面和雷达状态判断：启动离线 stub 或真机 sidecar、运动前检查状态、在离散动作/速度序列/地图导航之间选择、处理雷达拦停和原地打转提醒、标记点位并返回、只报告经过核验的到达。用户要求机器人去某处、探索、巡航或返回，或要求启动、自检、排查这套导航系统时使用。
 license: Apache-2.0
 compatibility: Python 3.10+。离线 stub 不需要机器人。真机模式需要主机接入机器人内网、安装 unitree_sdk2_python（R1-D 另需 GStreamer）、一个 MCP 宿主和支持图像输入的模型。
+metadata:
+  version: "1.0.0"
 ---
 
 # G1-D / R1-D 自然语言导航

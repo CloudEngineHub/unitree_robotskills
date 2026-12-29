@@ -1,6 +1,8 @@
 ---
 name: r1d-chess
 description: An agent manually controls a Unitree R1-D (R1-A7-D, Dex1 grippers) to play Chinese chess (xiangqi) - start the chess service and take over, read the board and choose a move, generate pick and place poses, run the full preflight, execute once, pass the serial visual gates, retract on faults, and review after the move. Use when the user asks to make the R1-D move a piece with this directory, or to check the service or board state.
+metadata:
+  version: "1.0.0"
 ---
 
 # R1-D chess control (manual agent workflow)

@@ -1,3 +1,11 @@
+---
+name: r1d-put-shoes-on-rack
+description: 当用户要求把鞋子放上鞋架时，使用 Unitree R1-D 拾起地上的两只鞋并放到鞋架上。
+compatibility: Linux、Python 3.10+。真机操作需要已配置的 R1-D 控制器，以及已标定的相机和运动接口。
+metadata:
+  version: "1.0.0"
+---
+
 # 鞋子上架
 
 [English](SKILL.md) | 中文

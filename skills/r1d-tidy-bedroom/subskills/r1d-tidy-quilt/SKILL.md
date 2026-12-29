@@ -2,6 +2,8 @@
 name: r1d-tidy-quilt
 description: "Spread a loose quilt corner onto the bed. Use on Unitree R1-D when asked to tidy the quilt or 整理被子."
 compatibility: Python 3.10+ on Linux. Physical operation requires a configured R1-D controller and calibrated camera and motion interfaces.
+metadata:
+  version: "1.0.0"
 ---
 
 # Tidy the quilt

@@ -20,14 +20,24 @@ Skills do not depend on each other: each manages its own dependencies, configura
 
 ## Skill requirements
 
-Every skill must meet these three requirements:
+These requirements apply to every skill, including those under `subskills/`.
 
-1. The skill directory contains a `SKILL.md`.
-2. `SKILL.md` starts with YAML frontmatter with these fields:
-   - `name`: lowercase letters, digits and hyphens only, identical to the skill's directory name (for example `g1d-chess`).
-   - `description`: what the skill does and when to use it, at most 1024 characters.
-   - The only optional fields are `license`, `compatibility`, `metadata` and `allowed-tools`.
+1. The skill directory must contain both `SKILL.md` and `SKILL.zh.md`.
+2. Both files must start with YAML frontmatter containing the three required fields `name`, `description` and `metadata`.
+   - `name` must match the skill's directory name exactly and contain only lowercase letters, digits and hyphens (for example `g1d-chess`).
+   - `description` must explain what the skill does and when to use it in at most 1024 characters.
+   - `metadata` must contain `version`. Both files must have the same `metadata.version`.
+   - The only optional top-level fields are `license`, `compatibility` and `allowed-tools`.
 3. The shell scripts in the skill have valid syntax.
+
+### Skill versions
+
+Use a semantic version string in `MAJOR.MINOR.PATCH` format for `metadata.version`. Default to `1.0.0` for the first stable release or when adding a version to an existing unversioned skill. Continue the existing version sequence for skills that already have a version.
+
+```yaml
+metadata:
+  version: "1.0.0"
+```
 
 ## Shared conventions
 

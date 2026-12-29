@@ -1,6 +1,8 @@
 ---
 name: r17a-three-cups
 description: Play the three-cup shell game with an R1-7a, using images, cup trajectories and conversation to judge the game phase, choose a cup, point on request and handle corrections.
+metadata:
+  version: "1.0.0"
 ---
 
 # Three-cup shell game

@@ -2,6 +2,8 @@
 name: r1d-straighten-pillow
 description: "Align a pillow on the bed using both grippers. Use for straighten the pillow or 摆正枕头 on Unitree R1-D."
 compatibility: Python 3.10+ on Linux. Physical operation requires a configured R1-D controller and calibrated camera and motion interfaces.
+metadata:
+  version: "1.0.0"
 ---
 
 # Straighten the pillow

@@ -2,6 +2,8 @@
 name: r1d-open-curtain
 description: "Open a sliding curtain to the requested extent. Use for open the curtain or 打开窗帘 on Unitree R1-D."
 compatibility: Python 3.10+ on Linux. Physical operation requires a configured R1-D controller and calibrated camera and motion interfaces.
+metadata:
+  version: "1.0.0"
 ---
 
 # Open the curtain

@@ -20,14 +20,24 @@
 
 ## 技能规范
 
-每个技能都要满足以下三条：
+以下要求适用于所有技能，包括 `subskills/` 下的子技能。
 
-1. 技能目录下有 `SKILL.md`。
-2. `SKILL.md` 以 YAML 头部开头，包含以下字段：
-   - `name`：只含小写字母、数字和连字符，并与技能目录名完全相同（如 `g1d-chess`）。
-   - `description`：说明技能做什么、什么时候用，不超过 1024 个字符。
-   - 可选字段只有 `license`、`compatibility`、`metadata` 和 `allowed-tools`。
+1. 技能目录下必须同时提供 `SKILL.md` 和 `SKILL.zh.md`。
+2. 两份文件都必须以 YAML 头部开头，包含 `name`、`description` 和 `metadata` 三个必填字段。
+   - `name` 只含小写字母、数字和连字符，并与技能目录名完全相同（如 `g1d-chess`）。
+   - `description` 说明技能做什么、什么时候用，不超过 1024 个字符。
+   - `metadata` 必须包含 `version`。中英文文件的 `metadata.version` 必须一致。
+   - 仅允许添加 `license`、`compatibility` 和 `allowed-tools` 这三个可选顶层字段。
 3. 技能里的 shell 脚本语法正确。
+
+### 技能版本
+
+`metadata.version` 使用语义化版本字符串，格式为 `主版本号.次版本号.修订号`。首次稳定发布或为已有技能补录版本时，默认从 `1.0.0` 开始。已有版本号的技能沿用原版本序列。
+
+```yaml
+metadata:
+  version: "1.0.0"
+```
 
 ## 通用约定
 

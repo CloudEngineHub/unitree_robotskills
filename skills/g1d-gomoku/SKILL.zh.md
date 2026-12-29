@@ -1,6 +1,8 @@
 ---
 name: g1d-gomoku
 description: 驱动 Unitree G1-D 自主执黑下五子棋。Agent 看四路图像识别棋局，自动选点并闭环取子、放置和归位；用户只需启动一轮并在松爪前确认。
+metadata:
+  version: "1.0.0"
 ---
 
 # G1-D 自主五子棋

@@ -1,3 +1,11 @@
+---
+name: r1d-straighten-pillow
+description: 当用户要求摆正枕头时，使用 Unitree R1-D 的双爪将枕头移到床上指定位置并对齐。
+compatibility: Linux、Python 3.10+。真机操作需要已配置的 R1-D 控制器，以及已标定的相机和运动接口。
+metadata:
+  version: "1.0.0"
+---
+
 # 摆正枕头
 
 [English](SKILL.md) | 中文

@@ -3,6 +3,8 @@ name: g1d-r1d-navigation
 description: Drive a Unitree G1-D or R1-D wheeled base toward natural-language goals through MCP tools, judging every step from camera frames and lidar status - bring up the offline stub or the real-robot sidecar, check status before moving, choose between discrete moves, velocity sequences and map navigation, react to lidar blocks and spin warnings, mark places and return to them, and report only verified arrival. Use when the user asks the robot to go somewhere, explore, patrol or come back, or asks to start, self-check or troubleshoot this navigation stack.
 license: Apache-2.0
 compatibility: Python 3.10+. The offline stub needs no robot. Real-robot mode needs a host on the robot's internal network, unitree_sdk2_python (plus GStreamer for R1-D), an MCP host and a model that accepts images.
+metadata:
+  version: "1.0.0"
 ---
 
 # G1-D / R1-D natural-language navigation
