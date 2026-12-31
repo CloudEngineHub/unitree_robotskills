@@ -9,6 +9,7 @@
   </p>
   <p align="center">
     <a href="https://hengguo-boop.github.io/unitree_robotskills.github.io/" target="_blank"><img src="https://img.shields.io/badge/Project_Page-B31B1B" alt="Project Page"></a>
+    <a href="https://robot-opensauce.com/organizations.html?org=unitree" target="_blank"><img src="https://img.shields.io/badge/OpenSauce-00804F" alt="OpenSauce"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License"></a>
     <a href="#demo"><img src="https://img.shields.io/badge/Robots-R1--D%20%7C%20R1--7a%20%7C%20G1--D%20%7C%20...-black" alt="Robots"></a>
     <a href="#skills"><img src="https://img.shields.io/badge/Models-DeepSeek%20%7C%20Qwen%20%7C%20Claude%20%7C%20GPT%20%7C%20...-6A5ACD" alt="Models"></a>
@@ -244,5 +245,11 @@ Each skill's own `safety.md` lists the specific limits of that skill.
 ## 7. License
 
 This project is licensed under the [Apache License 2.0](LICENSE). Third-party components bundled with a skill keep their original licenses, which are stored alongside them.
+
+## 8. Acknowledgements
+
+You can also browse the skills in this repository and watch real-world demos on [OpenSauce](https://robot-opensauce.com/organizations.html?org=unitree), an open-source platform for sharing robot skills and adapting them to different robots.
+
+---
 
 Our goal is to give AI agents the ability to act in the physical world, achieved step by step, one robot skill at a time.

@@ -9,6 +9,7 @@
   </p>
   <p align="center">
     <a href="https://hengguo-boop.github.io/unitree_robotskills.github.io/" target="_blank"><img src="https://img.shields.io/badge/Project_Page-B31B1B" alt="Project Page"></a>
+    <a href="https://robot-opensauce.com/organizations.html?org=unitree" target="_blank"><img src="https://img.shields.io/badge/OpenSauce-00804F" alt="OpenSauce"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License"></a>
     <a href="#demo"><img src="https://img.shields.io/badge/Robots-R1--D%20%7C%20R1--7a%20%7C%20G1--D%20%7C%20...-black" alt="Robots"></a>
     <a href="#skills"><img src="https://img.shields.io/badge/Models-DeepSeek%20%7C%20Qwen%20%7C%20Claude%20%7C%20GPT%20%7C%20...-6A5ACD" alt="Models"></a>
@@ -244,5 +245,11 @@ unitree_robotskills/
 ## 7. 许可证
 
 本项目采用 [Apache License 2.0](LICENSE)。技能内附带的第三方组件保留其原始许可证，许可证文件放在组件所在的目录。
+
+## 8. 致谢
+
+本仓库的技能和真机演示也可在 [OpenSauce](https://robot-opensauce.com/organizations.html?org=unitree) 上查看。OpenSauce 是一个开源的机器人技能平台，致力于推动技能共享和跨机型复用。
+
+---
 
 我们的目标是让 AI Agent 具备在物理世界中行动的能力，并以机器人技能为单位逐步实现。
